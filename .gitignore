@@ -165,6 +165,7 @@ ENV/
 __pycache__/
 *.py[cod]
 *.class
+.pytest_cache/
 
 # Local environment files
 .env
