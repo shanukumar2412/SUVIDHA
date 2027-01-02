@@ -1,0 +1,88 @@
+AMBEDKARNAGAR - A. ADUGODI
+SHARED BOUNDARY INVESTIGATION
+=================================================================
+Source: GBA December 2025 original KML
+Original source modified: NO
+
+WARD: Ambedkarnagar
+Original valid: False
+Candidate valid: True
+Candidate empty: False
+Original area: 3.257869966535973e-05
+Candidate area: 3.257869966535991e-05
+Area difference: 1.761828530288945e-19
+
+WARD: A Adugodi
+Original valid: False
+Candidate valid: True
+Candidate empty: False
+Original area: 0.0001445811707828685
+Candidate area: 0.0001445811707828684
+Area difference: 1.626303258728257e-19
+
+CANDIDATE PAIR
+-----------------------------------------------------------------
+Overlap area (square degrees): 0
+Approximate overlap area (m2): 0
+Shared boundary type: MultiLineString
+Shared boundary length (degrees): 0.0116830058431424
+Shared boundary length (metres): 1267.802481
+
+MAKE_VALID REFERENCE PAIR
+-----------------------------------------------------------------
+Reference overlap area (square degrees): 0
+Reference shared boundary length (degrees): 0.0117104939752324
+Reference shared boundary length (metres): 1270.853239
+
+MISSING REFERENCE SHARED-BOUNDARY SEGMENTS
+-----------------------------------------------------------------
+Missing geometry type: MultiLineString
+Missing total length (degrees): 2.76342368311782e-05
+Missing total length (metres): 3.066601
+Number of line components: 5
+
+SEGMENT 1
+Length: 1.525379 metres
+Coordinate count: 2
+Start: (77.6058583875397, 12.9497873653408)
+End:   (77.6058621582649, 12.9497741486475)
+  (77.6058583875397, 12.9497873653408)
+  (77.6058621582649, 12.9497741486475)
+
+SEGMENT 2
+Length: 1.525379 metres
+Coordinate count: 2
+Start: (77.6058621582649, 12.9497741486475)
+End:   (77.6058583875397, 12.9497873653408)
+  (77.6058621582649, 12.9497741486475)
+  (77.6058583875397, 12.9497873653408)
+
+SEGMENT 3
+Length: 0.000000 metres
+Coordinate count: 2
+Start: (77.6058583875397, 12.9497873653408)
+End:   (77.6058583875397, 12.9497873653408)
+  (77.6058583875397, 12.9497873653408)
+  (77.6058583875397, 12.9497873653408)
+
+SEGMENT 4
+Length: 0.015843 metres
+Coordinate count: 2
+Start: (77.6058585319387, 12.9497873430805)
+End:   (77.6058583875397, 12.9497873653408)
+  (77.6058585319387, 12.9497873430805)
+  (77.6058583875397, 12.9497873653408)
+
+SEGMENT 5
+Length: 0.000000 metres
+Coordinate count: 2
+Start: (77.6058583875397, 12.9497873653408)
+End:   (77.6058583875397, 12.9497873653409)
+  (77.6058583875397, 12.9497873653408)
+  (77.6058583875397, 12.9497873653409)
+
+FULL MISSING GEOMETRY WKT
+-----------------------------------------------------------------
+MULTILINESTRING ((77.60585838753973 12.949787365340795, 77.6058621582649 12.9497741486475), (77.6058621582649 12.9497741486475, 77.6058583875397 12.9497873653408), (77.6058583875397 12.9497873653408, 77.60585838753973 12.949787365340795), (77.6058585319387 12.9497873430805, 77.60585838753973 12.949787365340795), (77.60585838753973 12.949787365340795, 77.6058583875397 12.9497873653409))
+
+END OF REPORT

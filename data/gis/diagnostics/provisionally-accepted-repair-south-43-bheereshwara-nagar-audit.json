@@ -1,0 +1,82 @@
+{
+  "ward": {
+    "corporation": "South",
+    "ward_id": "43",
+    "ward_name": "Bheereshwara Nagar"
+  },
+  "source": "data\\gis\\gba-369-wards-december-2025.kml",
+  "source_snapshot": "December 2025",
+  "source_modified": false,
+  "original_geometry": {
+    "valid": false,
+    "invalidity_reason": "Self-intersection[77.5754802867539 12.8951592097931]",
+    "type": "Polygon",
+    "area": 6.929921445128068e-05
+  },
+  "repair": {
+    "method": "Remove B and duplicate A from A-B-A retraced sequence",
+    "preserved_coordinate": [
+      77.5754586460418,
+      12.8951469807313
+    ],
+    "removed_coordinates": [
+      [
+        77.5754802867539,
+        12.8951592097931
+      ],
+      [
+        77.5754586460418,
+        12.8951469807313
+      ]
+    ],
+    "candidate_type": "Polygon",
+    "candidate_valid": true,
+    "candidate_empty": false,
+    "candidate_area": 6.929921445128068e-05,
+    "area_difference": 0.0,
+    "make_valid_symmetric_difference": 0.0,
+    "status": "PROVISIONALLY_ACCEPTED"
+  },
+  "neighbor_validation": {
+    "other_wards_checked": 368,
+    "potential_adjacent_wards": [
+      {
+        "corporation": "South",
+        "ward_id": "42",
+        "ward_name": "RBI Layout",
+        "shared_boundary_degrees": 0.02373198873311309,
+        "overlap_area": 0.0,
+        "neighbor_valid_after_make_valid": true
+      },
+      {
+        "corporation": "South",
+        "ward_id": "45",
+        "ward_name": "Konanakunte",
+        "shared_boundary_degrees": 0.015668914376287313,
+        "overlap_area": 0.0,
+        "neighbor_valid_after_make_valid": true
+      },
+      {
+        "corporation": "South",
+        "ward_id": "53",
+        "ward_name": "Jaraganahalli",
+        "shared_boundary_degrees": 0.004714683823005974,
+        "overlap_area": 0.0,
+        "neighbor_valid_after_make_valid": true
+      },
+      {
+        "corporation": "South",
+        "ward_id": "44",
+        "ward_name": "Harinagar",
+        "shared_boundary_degrees": 0.0014641758650436054,
+        "overlap_area": 0.0,
+        "neighbor_valid_after_make_valid": true
+      }
+    ],
+    "total_overlap_area": 0.0
+  },
+  "limitations": [
+    "Geometric validation does not establish official boundary accuracy.",
+    "Official municipal boundary verification remains pending."
+  ]
+}

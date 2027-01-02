@@ -1,0 +1,224 @@
+{
+  "source": "GBA December 2025 original KML",
+  "source_modified": false,
+  "source_ward_count": 369,
+  "measurement_crs": "EPSG:32643 - WGS 84 / UTM zone 43N",
+  "repair_method": "Ambedkarnagar removes A and B, preserving A2. A Adugodi removes B and A, preserving A2.",
+  "candidate_results": {
+    "Ambedkarnagar": {
+      "valid": true,
+      "empty": false,
+      "area_change_percent": 5.407915442869137e-13,
+      "area_change_degrees_squared": 1.7618285302889447e-19
+    },
+    "A Adugodi": {
+      "valid": true,
+      "empty": false,
+      "area_change_percent": 1.1248375220108246e-13,
+      "area_change_degrees_squared": 1.6263032587282567e-19
+    }
+  },
+  "target_pair": {
+    "candidate_overlap_m2": 0.0,
+    "candidate_shared_boundary_m": 1269.7488323203122,
+    "make_valid_reference_overlap_m2": 0.0,
+    "make_valid_reference_shared_boundary_m": 1272.7872800004743
+  },
+  "neighbour_checks": {
+    "Central-27": {
+      "nearby_wards_checked": 7,
+      "overlapping_wards": [],
+      "maximum_overlap_area_m2": 0.0
+    },
+    "South-24": {
+      "nearby_wards_checked": 9,
+      "overlapping_wards": [
+        {
+          "corporation": "Central",
+          "ward_id": "27",
+          "ward_name": "Ambedkarnagar",
+          "original_valid": false,
+          "overlap_area_m2": 1.9778792479697993e-09,
+          "shared_boundary_m": 1269.7329623907506,
+          "boundary_distance_m": 0.0
+        }
+      ],
+      "maximum_overlap_area_m2": 1.9778792479697993e-09
+    }
+  },
+  "neighbour_details": {
+    "Central-27": [
+      {
+        "corporation": "Central",
+        "ward_id": "24",
+        "ward_name": "Agaram",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 366.4056319788318,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "South",
+        "ward_id": "25",
+        "ward_name": "National Games Village",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 542.0776545540515,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "South",
+        "ward_id": "26",
+        "ward_name": "Ejipura",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 929.5903754074395,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "Central",
+        "ward_id": "30",
+        "ward_name": "Vinayakanagar",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 670.3071582637975,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "South",
+        "ward_id": "24",
+        "ward_name": "A Adugodi",
+        "original_valid": false,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 1269.732962390751,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "Central",
+        "ward_id": "26",
+        "ward_name": "Vannarpet",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 962.7325735211498,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "Central",
+        "ward_id": "28",
+        "ward_name": "Neelasandra",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 871.2922962854972,
+        "boundary_distance_m": 0.0
+      }
+    ],
+    "South-24": [
+      {
+        "corporation": "Central",
+        "ward_id": "27",
+        "ward_name": "Ambedkarnagar",
+        "original_valid": false,
+        "overlap_area_m2": 1.9778792479697993e-09,
+        "shared_boundary_m": 1269.7329623907506,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "South",
+        "ward_id": "27",
+        "ward_name": "Sri Lakshmi Devi Ward",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 2242.280296764223,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "South",
+        "ward_id": "25",
+        "ward_name": "National Games Village",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 515.8998230001206,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "Central",
+        "ward_id": "36",
+        "ward_name": "Someshwara Nagara",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 437.44855352192803,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "South",
+        "ward_id": "23",
+        "ward_name": "Lakkasandra",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 869.8604756288426,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "South",
+        "ward_id": "28",
+        "ward_name": "Kormangala East",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 125.45453458764469,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "Central",
+        "ward_id": "30",
+        "ward_name": "Vinayakanagar",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 264.4816031719469,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "South",
+        "ward_id": "29",
+        "ward_name": "Kormangala West",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 3150.901472327872,
+        "boundary_distance_m": 0.0
+      },
+      {
+        "corporation": "Central",
+        "ward_id": "35",
+        "ward_name": "Hombegowda Nagara",
+        "original_valid": true,
+        "overlap_area_m2": 0.0,
+        "shared_boundary_m": 254.16889105610878,
+        "boundary_distance_m": 0.0
+      }
+    ]
+  },
+  "make_valid_remnant_analysis": {
+    "Central-27": {
+      "ward_name": "Ambedkarnagar",
+      "make_valid_geometry_type": "MultiPolygon",
+      "polygon_component_count": 2,
+      "collapsed_line_component_count": 0,
+      "collapsed_line_total_length_m": 0,
+      "candidate_vs_polygonal_reference_difference_m2": 1.9778792479697993e-09
+    },
+    "South-24": {
+      "ward_name": "A Adugodi",
+      "make_valid_geometry_type": "Polygon",
+      "polygon_component_count": 1,
+      "collapsed_line_component_count": 0,
+      "collapsed_line_total_length_m": 0,
+      "candidate_vs_polygonal_reference_difference_m2": 1.9778792479697993e-09
+    }
+  },
+  "acceptance_status": "PENDING_MANUAL_REVIEW",
+  "limitations": [
+    "The December 2025 KML is the source snapshot, not proof of current legal boundaries.",
+    "make_valid polygonal output is a comparison reference, not official ground truth.",
+    "Boundary proximity does not independently prove that no gap exists.",
+    "All neighbouring wards are repaired with make_valid for comparison."
+  ]
+}

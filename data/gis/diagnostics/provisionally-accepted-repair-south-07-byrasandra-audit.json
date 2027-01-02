@@ -1,0 +1,79 @@
+{
+  "ward": "Byrasandra",
+  "corporation": "South",
+  "ward_id": "7",
+  "source_file": "data\\gis\\gba-369-wards-december-2025.kml",
+  "source_snapshot": "December 2025",
+  "source_modified": false,
+  "repair_method": "Remove B and duplicate second A from A-B-A retrace; preserve first A",
+  "removed_coordinates": [
+    [
+      77.5796168433152,
+      12.9330596306411
+    ],
+    [
+      77.5796173153649,
+      12.9330451533696
+    ]
+  ],
+  "original_valid": false,
+  "candidate_valid": true,
+  "candidate_empty": false,
+  "candidate_geometry_type": "Polygon",
+  "original_area": 9.514808496379471e-05,
+  "candidate_area": 9.514808496379471e-05,
+  "area_difference": 0.0,
+  "symmetric_difference_vs_make_valid_polygonal_result": 0.0,
+  "neighbor_checks": [
+    {
+      "corporation": "South",
+      "ward_id": "8",
+      "ward_name": "Tilak Nagara",
+      "shared_boundary_degrees": 0.03970681639717981,
+      "overlap_area": 0.0
+    },
+    {
+      "corporation": "Central",
+      "ward_id": "38",
+      "ward_name": "Kanakanapalya",
+      "shared_boundary_degrees": 0.009600695762597903,
+      "overlap_area": 0.0
+    },
+    {
+      "corporation": "South",
+      "ward_id": "12",
+      "ward_name": "Pattabhirama Nagara",
+      "shared_boundary_degrees": 0.011584966823837006,
+      "overlap_area": 0.0
+    },
+    {
+      "corporation": "Central",
+      "ward_id": "37",
+      "ward_name": "BHEL Ward",
+      "shared_boundary_degrees": 0.0019308753320386005,
+      "overlap_area": 0.0
+    },
+    {
+      "corporation": "West",
+      "ward_id": "105",
+      "ward_name": "Yediyuru",
+      "shared_boundary_degrees": 0.009013422564180607,
+      "overlap_area": 0.0
+    },
+    {
+      "corporation": "West",
+      "ward_id": "106",
+      "ward_name": "Devagiri Temple Ward",
+      "shared_boundary_degrees": 0.00961177635093746,
+      "overlap_area": 0.0
+    }
+  ],
+  "neighbor_count": 6,
+  "total_neighbor_overlap_area": 0.0,
+  "review_status": "PROVISIONALLY_ACCEPTED",
+  "limitations": [
+    "Not independently verified against an official surveyed boundary.",
+    "Neighbour checks establish zero measured overlap, not complete boundary agreement.",
+    "Source KML has not been modified."
+  ]
+}

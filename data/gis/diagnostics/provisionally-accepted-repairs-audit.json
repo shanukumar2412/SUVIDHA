@@ -1,0 +1,90 @@
+{
+  "audit_title": "GBA Ward Geometry Repair Audit",
+  "created_utc": "2026-12-26T10:20:53.541712+00:00",
+  "source_file": "gba-369-wards-december-2025.kml",
+  "source_snapshot": "December 2025",
+  "source_modified": false,
+  "repair_count": 2,
+  "repair_records": [
+    {
+      "corporation": "South",
+      "ward_id": "61",
+      "ward_name": "Kodi Chikkanahalli",
+      "source_file": "gba-369-wards-december-2025.kml",
+      "source_snapshot": "December 2025",
+      "repair_method": "Remove exact retraced A-B-A boundary spike",
+      "removed_coordinates": [
+        [
+          77.6227287492428,
+          12.917299861772
+        ],
+        [
+          77.6227281851987,
+          12.9172946174513
+        ],
+        [
+          77.6227287492428,
+          12.917299861772
+        ]
+      ],
+      "original_valid": false,
+      "candidate_valid": true,
+      "candidate_empty": false,
+      "candidate_geometry_type": "Polygon",
+      "original_area_degrees_squared": 9.386764224470745e-05,
+      "candidate_area_degrees_squared": 9.386764224467191e-05,
+      "absolute_area_difference": 3.553472620321241e-17,
+      "percentage_area_difference": 3.785620406931651e-11,
+      "relative_area_tolerance": 1e-09,
+      "area_check_passed": true,
+      "review_status": "PROVISIONALLY_ACCEPTED",
+      "official_boundary_independently_verified": false
+    },
+    {
+      "corporation": "South",
+      "ward_id": "20",
+      "ward_name": "Madiwala",
+      "source_file": "gba-369-wards-december-2025.kml",
+      "source_snapshot": "December 2025",
+      "repair_method": "Remove exact retraced A-B-A boundary spike",
+      "removed_coordinates": [
+        [
+          77.6227287492428,
+          12.917299861772
+        ],
+        [
+          77.6227281851987,
+          12.9172946174513
+        ],
+        [
+          77.6227287492428,
+          12.917299861772
+        ]
+      ],
+      "original_valid": false,
+      "candidate_valid": true,
+      "candidate_empty": false,
+      "candidate_geometry_type": "Polygon",
+      "original_area_degrees_squared": 5.735595170380889e-05,
+      "candidate_area_degrees_squared": 5.735595170384442e-05,
+      "absolute_area_difference": 3.553472620321241e-17,
+      "percentage_area_difference": 6.19547320681153e-11,
+      "relative_area_tolerance": 1e-09,
+      "area_check_passed": true,
+      "review_status": "PROVISIONALLY_ACCEPTED",
+      "official_boundary_independently_verified": false
+    }
+  ],
+  "relationship_check": {
+    "shared_boundary_length_degrees": 0.0001368956521189278,
+    "approximate_shared_boundary_metres": 14.853671626833904,
+    "overlap_area_degrees_squared": 0.0,
+    "intersection_type": "MultiLineString",
+    "polygon_overlap": false
+  },
+  "limitations": [
+    "Geometric validity does not independently verify official boundaries.",
+    "Area differences are retained as measured floating-point values.",
+    "Corrections remain provisional pending authoritative boundary verification."
+  ]
+}
